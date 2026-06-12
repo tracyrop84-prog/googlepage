@@ -1,0 +1,25 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+input[type="text"]{
+    width: 400px;
+    padding: 10px;
+    border-radius: 20px;
+}
+button{
+    width: auto;
+    padding: 5px;
+    border-radius: 5px;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
